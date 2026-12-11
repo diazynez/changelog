@@ -140,6 +140,15 @@
    ]}
   ]
  },
+ "3.6Sp8f1": {
+  "groups": [
+   {"title": "主人物", "characters": [
+    {"name": "须佐", "items": ["给须佐高达状态的技能增加耗耐"]},
+    {"name": "金鸣", "items": ["wi伤害降低20"]},
+    {"name": "卍虚", "items": ["修复音质"]}
+   ]}
+  ]
+ },
  "3.6Sp8": {
   "groups": [
    {"title": "主人物", "characters": [
