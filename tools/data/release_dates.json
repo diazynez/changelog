@@ -190,5 +190,59 @@
   "confidence": "high",
   "source": "B站补丁发布动态（用户确认）",
   "note": ""
+ },
+ "3.5.3&3.5.4": {
+  "date": "2021-06-25",
+  "confidence": "high",
+  "source": "B站 diazynez 专栏《死神VS火影·绊 3.5.3 竞技改 正式上线》cv11879039",
+  "note": "对应 3.532并阶改动.docx（3.5.3 竞技改）。此版本发布时「死神VS火影吧」B站官方号尚未创立，由 diazynez 发布。"
+ },
+ "3.6Sp1": {
+  "date": "2021-08-15",
+  "confidence": "high",
+  "source": "B站 diazynez 专栏《死神VS火影·绊 3.6Sp1 竞技改 正式上线》cv12679377",
+  "note": "专栏明确写「改动见 3.6Sp1并阶改动.docx」，即本档案转录源。账号 diazynez。"
+ },
+ "3.6Sp4": {
+  "date": "2022-01-01",
+  "confidence": "high",
+  "source": "B站 diazynez 动态 opus/610629347447930541",
+  "note": "《死神VS火影·绊 3.6Sp4 竞技改 正式上线》，账号 diazynez。"
+ },
+ "3.6Sp5": {
+  "date": "2022-02-01",
+  "confidence": "high",
+  "source": "B站 diazynez 动态 opus/622163941689017693",
+  "note": "内容与我方 Sp5 转录逐条吻合。账号 diazynez。"
+ },
+ "3.6Sp5e1": {
+  "date": "2022-03-12",
+  "confidence": "high",
+  "source": "B站 diazynez 动态 opus/636698678019489801",
+  "note": "内容与我方 Sp5e1 转录逐条吻合。账号 diazynez。Sp5e1 晚于 Sp5。"
+ },
+ "3.6Sp6": {
+  "date": "2022-05-01",
+  "confidence": "high",
+  "source": "B站 diazynez 动态 opus/655158370087469061",
+  "note": "内容与我方 Sp6 转录逐条吻合。账号 diazynez。"
+ },
+ "3.6Sp8": {
+  "date": "2022-07-02",
+  "confidence": "medium",
+  "source": "B站动态 opus/678127262519787621（标题作「3.6.8 新版本发布」）",
+  "note": "改动内容与我方 3.6Sp8 转录逐字吻合（白哉u集气10→5、卍白su-j、渣佐瞬步等），判定为同一版本的两种叫法（Sp8 / 官方 3.6.8）。发布于官方号创立前后。"
+ },
+ "3.6Sp9f2": {
+  "date": "2022-10-16",
+  "confidence": "high",
+  "source": "B站「死神VS火影吧」动态 opus/711901304909201431",
+  "note": "官方版 3.6.9.2 = 竞技改 3.6Sp9f2；动态称「修复了一些BUG」，未列逐条改动，故本档案仅收录版本占位。"
+ },
+ "3.6Sp9Xmas": {
+  "date": "2022-12-25",
+  "confidence": "high",
+  "source": "B站「死神VS火影吧」动态 opus/743438502472974336",
+  "note": "《BVN竞技改3.6Sp9Xmas（3.6.9Xmas）发布》，仅下载链接无逐条改动。Sp9Xmas 晚于 Sp9。"
  }
 }

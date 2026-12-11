@@ -155,8 +155,8 @@ ALIASES = {
     "尾兽化暴走":"naruto_ver2","二尾":"naruto_ver2","漩涡·鸣人 尾兽化暴走":"naruto_ver2","四尾：":"naruto_ver2","四尾":"naruto_ver2",
 
     # ---- 佐助/鼬/斑/带土 ----
-    "佐助":"sasuke","宇智波佐助":"sasuke","宇智波·佐助":"sasuke","佐助 天手力":"sasuke_amenotejikara","宇智波·佐助 天手力":"sasuke_amenotejikara",
-    "咒佐":"sasuke_juin","渣佐":"sasuke_juin","咒印佐助":"sasuke_juin",
+    "佐助":"sasuke","宇智波佐助":"sasuke","宇智波·佐助":"sasuke","渣佐":"sasuke","佐助 天手力":"sasuke_amenotejikara","宇智波·佐助 天手力":"sasuke_amenotejikara",
+    "咒佐":"sasuke_juin","咒印佐助":"sasuke_juin",
     "鹰佐":"sasuke_taka","鹰小队":"sasuke_taka","佐助 鹰小队":"sasuke_taka","宇智波·佐助 鹰小队":"sasuke_taka",
     "须佐":"sasuke_susanoo","须佐能乎":"sasuke_susanoo","宇智波·佐助 须佐能乎":"sasuke_susanoo",
     "鼬":"itachi","宇智波鼬":"itachi","宇智波·鼬":"itachi","宇智波·鼬（调整负责：diaznez）":"itachi",
