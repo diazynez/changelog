@@ -266,7 +266,10 @@ def parse_doc(paras):
 VERSION_ORDER = ["3.8.8.6", "3.8.8.5", "3.8.8.4", "3.8.8.3", "3.8.8.2", "3.8.8.1", "3.8.8",
                  "3.8.6.6", "3.8.6.5", "3.8.6", "3.8.5.11", "3.8.5.10", "3.8.5.9", "3.8.5.8", "3.8.5.2", "3.8.5.1", "3.8.5",
                  "3.8.4.5", "3.8.4.4", "3.8.4.3", "3.8.4.2", "3.8.4.1", "3.8.4", "3.8.3.1", "3.8.3",
-                 "3.8.2.1", "3.8.2", "3.8.1.1", "3.8.1", "3.8.0.3", "3.8.0.2", "3.8.0.1", "3.8.0"]
+                 "3.8.2.1", "3.8.2", "3.8.1.1", "3.8.1", "3.8.0.3", "3.8.0.2", "3.8.0.1", "3.8.0",
+                 # 3.5 / 3.6 历史版本（由 old_docs_*.json 转录，年代久远、用词歧义大，逐条经用户确认）
+                 "3.6Sp9", "3.6Sp9Xmas", "3.6Sp8", "3.6Sp6", "3.6Sp5", "3.6Sp5e1", "3.6Sp4", "3.6Sp3", "3.6Sp2", "3.6Sp1",
+                 "3.5.3&3.5.4", "3.5.2", "3.5.1"]
 
 # 有版本号但暂时没有任何改动记录的版本（后续拿到资料再补）
 PENDING_VERSIONS = {}
@@ -380,7 +383,8 @@ form_split_used = {}
 # 补丁长图：screenshots.json 为 3.8.8 起的补丁长图转录，
 # docx_shots.json 为 3.8.8 以前各版本 docx 里内嵌的补丁截图转录，
 # patch_notes.json 为没有 docx/长图的早期小补丁（3.8.0.x / 3.8.1.1）手工转录。
-for _src in ("screenshots.json", "docx_shots.json", "patch_notes.json"):
+for _src in ("screenshots.json", "docx_shots.json", "patch_notes.json",
+             "old_docs_35.json", "old_docs_36.json", "old_docs_36b.json"):
     shots = json.load(open(os.path.join(TOOLDATA, _src), encoding="utf-8"))
     for ver, sobj in shots.items():
         for g in sobj.get("groups", []):

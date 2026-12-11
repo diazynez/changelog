@@ -53,6 +53,11 @@ ASSIST_NICK = {
     "音梦": "nemu", "涅·音梦": "nemu", "妮露": "nel",
     "一角": "ikkaku_bankai", "斑目·一角 卍解": "ikkaku_bankai",
     "深作": "fukasaku", "志麻": "fukasaku", "深作仙人&志麻仙人": "fukasaku",
+    # 3.5/3.6 老文档辅助位用词（用户确认）；「飞雷神」是天手力佐助前身、现已删除，不建卡
+    "辅助蝎": "hiruko", "辅助天天": "tenten", "碎蜂辅助": "soifon",
+    "水门辅助": "minato", "四代": "minato", "吱吱熊": "shishio",
+    # 老文档辅助旧称（用户确认）：白一护=完全虚化牛头，修行一护=最后的月牙天冲
+    "白一护": "ogihci_vasto_lord", "修行一护": "ichigo_dangai",
 }
 def official(fid):
     if fid in EXTRA_NAMES:
@@ -205,6 +210,23 @@ ALIASES = {
     "斩月 死神之力":"ogihci","斩月死神之力":"ogihci",
     # 裸「斩月」= 语言文件里的独立角色 zangetsu，待用户确认（文档中暂未出现该写法）
     "斩月":"zangetsu",
+
+    # ---- 3.5/3.6 旧文档用词（2026-12-11 用户逐条确认） ----
+    # 注意「卍白」是冬狮郎卍解，「帝白」才是白哉卍解，极易混淆
+    "卍白":"toushirou_bankai", "万白":"toushirou_bankai",
+    "万户":"ichigo_bankai",           # 3.5 旧称：黑崎·一护 卍解
+    "狼叔":"starrk",                   # 柯雅泰·史塔克
+    "新罗":"gaara",                    # 新·我爱罗
+    "虚护":"ichigo_vizard", "虚户":"ichigo_vizard",   # 黑崎·一护 虚化 卍解
+    "新小乌":"ulquiorra", "新大乌":"ulquiorra_murcielago",
+    "新金鸣":"naruto_kyubi", "新碎蜂":"soifon",
+    "我爱罗·新":"gaara", "水月二段":"suigetsu", "修行一护":"ichigo",
+    "井上":"orihime", "蛇":"orochimaru",
+    "始解白哉":"byakuya", "卍解白哉":"byakuya_bankai",
+    "新帝白":"byakuya_bankai",   # 新·卍解白哉；与「帝白」同为卍解白哉，区别于普通白哉
+    "雨龙一段":"uryuu", "雨龙二段":"uryuu_ginreigojiaku", "一段雨龙":"uryuu",
+    "新乌":"ulquiorra", "新迪":"deidara", "新金":"naruto_kyubi",
+    "103破面":"dordoni",
 }
 
 # remove duplicate-key accidents by normalizing at build time
